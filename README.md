@@ -80,6 +80,7 @@ If you're launching a SaaS, AI tool, indie product, or dev tool, **directory sub
 
 *SaaS-specific directories. Curated for buyers comparing software options.*
 
+- **[Findly.tools](https://findly.tools)** · DR 82 · dofollow · free + paid tier — SaaS and AI tool directory. Free listing stays live with a small badge; one-time Premium removes it.
 - **[AlternativeTo](https://alternativeto.net)** · DR 76 · dofollow · free — List as alternative to competitors.
 - **[SaaSHub](https://www.saashub.com)** · DR 76 · dofollow · free — Register then submit.
 - **[Similar Sites](https://www.similarsites.com)** · DA 68 · nofollow · free
